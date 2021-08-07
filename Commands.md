@@ -3,7 +3,7 @@
 ### Sections
 
 - [Tournament commands](#tournament-commands)
-- [Other commands](#other-commands)
+- [Miscellaneous commands](#miscellaneous-commands)
 
 ## Tournament commands
 
