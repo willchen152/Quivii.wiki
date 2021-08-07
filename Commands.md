@@ -1,9 +1,9 @@
-## Quivii Command Documentation
+# Quivii Command Documentation
 
 ### Sections
 
-- [Tournament commands](https://github.com/PotatoDistribution/Quivii/wiki/Commands#tournament-commands)
-- [Other commands](https://github.com/PotatoDistribution/Quivii/wiki/Commands#other-commands)
+- [Tournament commands](#tournament-commands)
+- [Other commands](#other-commands)
 
 ## Tournament commands
 
