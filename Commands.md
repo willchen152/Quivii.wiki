@@ -1,5 +1,3 @@
-# Quivii Command Documentation
-
 ### Sections
 
 - [Tournament commands](#tournament-commands)
