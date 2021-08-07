@@ -3,7 +3,7 @@
 ### Sections
 
 - [Tournament commands](https://github.com/PotatoDistribution/Quivii/wiki/Commands#tournament-commands)
-- [Other commands](https://github.com/PotatoDistribution/Quivii/wiki/_new#other-commands)
+- [Other commands](https://github.com/PotatoDistribution/Quivii/wiki/Commands#other-commands)
 
 ## Tournament commands
 
