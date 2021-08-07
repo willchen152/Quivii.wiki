@@ -6,4 +6,4 @@ Here, you can find a variety of resources to help you use our bot (or your own i
 See the full list of bot commands in the [Commands page](/PotatoDistribution/Quivii/wiki/Commands).
 
 ## Source Code
-See the source code outline to learn how to edit it yourself in the [Source Code page](/PotatoDistribution/Quivii/wiki/Source_Code).
+See the source code outline to learn how to edit it yourself in the [Source Code page](/PotatoDistribution/Quivii/wiki/Source-Code).
